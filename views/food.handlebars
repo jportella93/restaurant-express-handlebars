@@ -10,13 +10,13 @@
         <div class="float-left">Vegetarian </div>
         <div class="float-right">
             {{#if foodData.vegetarian }}✅{{else}}❌{{/if}}
-    </li>
+        </div>
     </li>
     <li class="list-group-item">
         <div class="float-left">Price</div>
         <div class="float-right">
             {{foodData.price}}€
-    </li>
+        </div>
     </li>
     <li class="list-group-item">
         <div class="float-left">Where else to find it?</div>
@@ -24,6 +24,6 @@
             <a href="{{foodData.address}}" target="_blank" rel="noreferrer">
                 {{> map }}
             </a>
-    </li>
+        </div>
     </li>
 </ul>
